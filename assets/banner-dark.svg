@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">flowerd-ance</title>
+  <desc id="desc">A glowing botanical and orbital illustration with the tagline: Stay curious. Keep creating.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0813"/>
+      <stop offset="0.56" stop-color="#120D20"/>
+      <stop offset="1" stop-color="#201437"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.58" stop-color="#F1D9FF"/>
+      <stop offset="1" stop-color="#DD8CEE"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB9F5"/>
+      <stop offset="0.48" stop-color="#C355D1"/>
+      <stop offset="1" stop-color="#7D72FF"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C355D1" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#C355D1" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#8D83FF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E387ED"/>
+      <stop offset="1" stop-color="#8D83FF"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.35" cy="0.28" r="0.8">
+      <stop offset="0" stop-color="#FFF8DD"/>
+      <stop offset="0.48" stop-color="#FFB996"/>
+      <stop offset="1" stop-color="#C355D1"/>
+    </radialGradient>
+    <radialGradient id="washPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C355D1" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#C355D1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#765CFF" stop-opacity="0.27"/>
+      <stop offset="1" stop-color="#765CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#C997F0" opacity="0.23"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="21"/>
+    </filter>
+    <clipPath id="card">
+      <rect width="1280" height="360" rx="32"/>
+    </clipPath>
+    <style>
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes drift { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-7px) } }
+      .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 28s linear infinite; }
+      .drift { animation: drift 5.5s ease-in-out infinite; }
+      .drift.delay { animation-delay: -2.1s; }
+      @media (prefers-reduced-motion: reduce) { .orbit,.drift { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect x="18" y="18" width="1244" height="324" rx="23" fill="url(#dots)" opacity="0.52"/>
+    <ellipse cx="1035" cy="86" rx="270" ry="220" fill="url(#washPurple)"/>
+    <ellipse cx="850" cy="320" rx="260" ry="185" fill="url(#washBlue)"/>
+
+    <!-- Flowing botanical ribbons -->
+    <path d="M594 318 C724 292 740 234 835 218 C918 204 948 243 1034 222 C1122 201 1143 135 1258 128" fill="none" stroke="url(#ribbon)" stroke-width="2.2" opacity="0.9"/>
+    <path d="M624 338 C745 320 781 276 851 264 C941 249 971 282 1050 252 C1124 224 1150 181 1258 178" fill="none" stroke="#D77AE5" stroke-width="1.4" stroke-dasharray="3 10" stroke-linecap="round" opacity="0.5"/>
+    <path d="M696 344 C775 313 816 302 866 303 C933 304 964 325 1036 304 C1110 283 1160 250 1250 249" fill="none" stroke="#9189FF" stroke-width="1.2" opacity="0.32"/>
+
+    <!-- Leaping petal accents -->
+    <g class="drift" fill="url(#petal)">
+      <path d="M700 76 C721 49 754 49 765 65 C748 91 719 96 700 76Z" opacity="0.82"/>
+      <path d="M1160 70 C1178 46 1203 46 1213 59 C1201 82 1178 87 1160 70Z" opacity="0.62"/>
+    </g>
+    <g class="drift delay">
+      <circle cx="742" cy="137" r="5" fill="#FFB996"/>
+      <circle cx="1167" cy="292" r="4" fill="#E387ED" opacity="0.72"/>
+      <circle cx="1116" cy="58" r="3.5" fill="#9B93FF" opacity="0.68"/>
+    </g>
+
+    <!-- Orbiting flower -->
+    <g transform="translate(983 181)">
+      <circle r="122" fill="#C355D1" opacity="0.27" filter="url(#soft)"/>
+      <g class="orbit">
+        <ellipse rx="184" ry="109" transform="rotate(-18)" fill="none" stroke="url(#accent)" stroke-width="1.8" stroke-dasharray="5 12" stroke-linecap="round" opacity="0.78"/>
+        <ellipse rx="146" ry="146" fill="none" stroke="#9B93FF" stroke-width="1" opacity="0.24"/>
+        <circle cx="170" cy="-55" r="6" fill="#FFB996"/>
+        <circle cx="-173" cy="61" r="4.5" fill="#E387ED"/>
+      </g>
+      <g id="flower-core" stroke="url(#accent)" stroke-width="1.6">
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.18" transform="rotate(0)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.25" transform="rotate(45)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.36" transform="rotate(90)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.25" transform="rotate(135)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.18" transform="rotate(180)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.25" transform="rotate(225)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.36" transform="rotate(270)"/>
+        <path d="M0 0 C-43 -30 -47 -91 0 -121 C47 -91 43 -30 0 0Z" fill="url(#petal)" fill-opacity="0.25" transform="rotate(315)"/>
+      </g>
+      <circle r="27" fill="url(#core)" stroke="#241732" stroke-width="5" opacity="0.98"/>
+      <circle r="9" fill="#FFFFFF" opacity="0.72"/>
+    </g>
+
+    <!-- Editorial copy -->
+    <g font-family="'Segoe UI','SF Pro Display','Helvetica Neue',Arial,sans-serif">
+      <g transform="translate(86 74)">
+        <circle cx="5" cy="-5" r="4.5" fill="#E387ED"/>
+        <text x="20" y="0" font-size="13" font-weight="700" letter-spacing="2.6" fill="#D49AE8">OPEN SOURCE LEARNER</text>
+      </g>
+      <text x="82" y="171" font-size="78" font-weight="760" letter-spacing="-3.4" fill="url(#ink)">flowerd-ance</text>
+      <rect x="86" y="196" width="70" height="5" rx="2.5" fill="url(#accent)"/>
+      <text x="86" y="245" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="25" font-weight="600" letter-spacing="1.2" fill="#E5D9ED">保持好奇，认真创造，持续生长。</text>
+      <text x="87" y="281" font-size="16" font-weight="600" letter-spacing="2.2" fill="#AE9CBB">STAY CURIOUS. KEEP CREATING.</text>
+
+      <!-- Minimal signature pills -->
+      <g transform="translate(87 307)" font-size="10.5" font-weight="700" letter-spacing="1.7">
+        <rect width="82" height="25" rx="12.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#6F5588"/>
+        <text x="41" y="16.5" text-anchor="middle" fill="#D9BDE9">LEARN</text>
+        <rect x="92" width="82" height="25" rx="12.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#6F5588"/>
+        <text x="133" y="16.5" text-anchor="middle" fill="#D9BDE9">BUILD</text>
+        <rect x="184" width="86" height="25" rx="12.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#6F5588"/>
+        <text x="227" y="16.5" text-anchor="middle" fill="#D9BDE9">SHARE</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1278" height="358" rx="31" fill="none" stroke="#3A2851" stroke-width="2"/>
+</svg>
